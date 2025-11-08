@@ -1,5 +1,5 @@
-data/
-*.csv
+.venv
+./data
 .ipynb_checkpoints/
-.venv/
+*.csv
 __pycache__/
